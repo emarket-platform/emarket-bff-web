@@ -1,0 +1,14 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: emarket-bff-web
+
+  profiles:
+    default: local
+
+  output:
+    ansi:
+      enabled: always # Включить поддержку ANSI
+
